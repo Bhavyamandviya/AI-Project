@@ -1,0 +1,16 @@
+[
+  {"question": "What does the learning rate control in gradient descent?", "source": "unit2-optimisation.pdf", "page": 2},
+  {"question": "What happens if the learning rate is set too high?", "source": "unit2-optimisation.pdf", "page": 2},
+  {"question": "Why does gradient descent move opposite to the gradient?", "source": "unit2-optimisation.pdf", "page": 1},
+  {"question": "Is the minimum found by gradient descent global or local?", "source": "unit2-optimisation.pdf", "page": 1},
+  {"question": "What is the difference between SGD and batch gradient descent?", "source": "unit2-optimisation.pdf", "page": 3},
+  {"question": "What batch size is typically used in practice?", "source": "unit2-optimisation.pdf", "page": 3},
+  {"question": "How do you tell that a model is overfitting?", "source": "unit3-ml-basics.pdf", "page": 1},
+  {"question": "What can you do to fix underfitting?", "source": "unit3-ml-basics.pdf", "page": 1},
+  {"question": "What are the three components of expected prediction error?", "source": "unit3-ml-basics.pdf", "page": 2},
+  {"question": "Why is total error U-shaped as complexity increases?", "source": "unit3-ml-basics.pdf", "page": 2},
+  {"question": "How does bagging differ from boosting?", "source": "unit3-ml-basics.pdf", "page": 2},
+  {"question": "How does k-fold cross validation split the data?", "source": "unit3-ml-basics.pdf", "page": 3},
+  {"question": "Why must scaling be fitted inside each training fold?", "source": "unit3-ml-basics.pdf", "page": 3},
+  {"question": "What is stratified k-fold used for?", "source": "unit3-ml-basics.pdf", "page": 3}
+]
