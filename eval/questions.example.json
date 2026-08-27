@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is the bias-variance tradeoff?",
+    "source": "unit3-ml-basics.pdf",
+    "page": 14
+  },
+  {
+    "question": "How does k-fold cross validation split the data?",
+    "source": "unit3-ml-basics.pdf",
+    "page": 21
+  },
+  {
+    "question": "Why does gradient descent need a learning rate?",
+    "source": "unit2-optimisation.pdf",
+    "page": 7
+  }
+]

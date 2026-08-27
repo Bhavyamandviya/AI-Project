@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.local
+
+# Local data -- don't commit your course PDFs or the vector index
+data/pdfs/*
+!data/pdfs/.gitkeep
+data/chroma/
+eval/results/

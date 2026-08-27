@@ -1,0 +1,13 @@
+# Core RAG stack -- all free, all runs on a laptop CPU
+sentence-transformers==3.3.1   # local embeddings (all-MiniLM-L6-v2, ~80MB)
+chromadb==0.5.23               # local vector store, no server needed
+pypdf==5.1.0                   # PDF text extraction
+streamlit==1.41.1              # web UI
+python-dotenv==1.0.1           # loads your API key from .env
+
+# LLM backend
+google-generativeai==0.8.3     # Gemini free-tier API  (default)
+ollama==0.4.5                  # optional: offline local model instead
+
+# Evaluation
+matplotlib==3.9.3
